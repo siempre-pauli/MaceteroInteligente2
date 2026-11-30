@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8F1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌱 Control del macetero"
+            android:textColor="#285B38"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Configura el funcionamiento de tu dispositivo"
+            android:textColor="#657963"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/tvEstadoControl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#FFF0D5"
+            android:padding="14dp"
+            android:text="Consultando configuración..."
+            android:textColor="#95681F" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#FFFFFF"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Modo de funcionamiento"
+                android:textColor="#285B38"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/rgModo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <RadioButton
+                    android:id="@+id/rbAutomatico"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Automático"
+                    android:textColor="#285B38"
+                    android:buttonTint="#387749"
+                    android:checked="true" />
+
+                <RadioButton
+                    android:id="@+id/rbManual"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Manual"
+                    android:textColor="#285B38"
+                    android:buttonTint="#387749" />
+
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/tvDescripcionModo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Las luces se controlan según la humedad del suelo."
+                android:textColor="#657963"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="#FFFFFF"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Umbral de riego"
+                android:textColor="#285B38"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvUmbral"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="40%"
+                android:textColor="#387749"
+                android:textSize="40sp"
+                android:textStyle="bold" />
+
+            <SeekBar
+                android:id="@+id/sbUmbral"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:max="100"
+                android:progress="40"
+                android:progressTint="#387749"
+                android:thumbTint="#387749" />
+
+            <TextView
+                android:id="@+id/tvDescripcionUmbral"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Si la humedad baja del 40%, la planta necesita riego."
+                android:textColor="#657963"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="#FFFFFF"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Control manual de luces"
+                android:textColor="#285B38"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/rgLuces"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <RadioButton
+                    android:id="@+id/rbLedVerde"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🟢 Encender LED verde"
+                    android:textColor="#285B38"
+                    android:buttonTint="#387749"
+                    android:checked="true" />
+
+                <RadioButton
+                    android:id="@+id/rbLedRojo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🔴 Encender LED rojo"
+                    android:textColor="#285B38"
+                    android:buttonTint="#387749" />
+
+                <RadioButton
+                    android:id="@+id/rbApagarLuces"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="⚪ Apagar ambas luces"
+                    android:textColor="#285B38"
+                    android:buttonTint="#387749" />
+
+            </RadioGroup>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnGuardarConfiguracion"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#387749"
+            android:text="Guardar configuración"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/btnVolver"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#E1EFDF"
+            android:text="Volver al inicio"
+            android:textAllCaps="false"
+            android:textColor="#285B38" />
+
+    </LinearLayout>
+
+</ScrollView>

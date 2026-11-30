@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8F1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="🌱"
+            android:textSize="65sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crear cuenta"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#285B38" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Comienza a cuidar tus plantas"
+            android:textSize="15sp"
+            android:textColor="#657963" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Nombre"
+            android:textColor="#285B38"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Ingresa tu nombre"
+            android:inputType="textPersonName"
+            android:autofillHints="name"
+            android:textColor="#263C2A"
+            android:textColorHint="#758176"
+            android:backgroundTint="#387749" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Correo electrónico"
+            android:textColor="#285B38"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/etCorreoRegistro"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Ingresa tu correo"
+            android:inputType="textEmailAddress"
+            android:autofillHints="emailAddress"
+            android:textColor="#263C2A"
+            android:textColorHint="#758176"
+            android:backgroundTint="#387749" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Contraseña"
+            android:textColor="#285B38"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/etContrasenaRegistro"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Ingresa tu contraseña"
+            android:inputType="textPassword"
+            android:autofillHints="newPassword"
+            android:textColor="#263C2A"
+            android:textColorHint="#758176"
+            android:backgroundTint="#387749" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Confirmar contraseña"
+            android:textColor="#285B38"
+            android:textSize="15sp" />
+
+        <EditText
+            android:id="@+id/etConfirmarContrasena"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Repite tu contraseña"
+            android:inputType="textPassword"
+            android:textColor="#263C2A"
+            android:textColorHint="#758176"
+            android:backgroundTint="#387749" />
+
+        <Button
+            android:id="@+id/btnRegistrar"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="25dp"
+            android:backgroundTint="#387749"
+            android:text="Registrarse"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvVolverLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:minHeight="48dp"
+            android:gravity="center"
+            android:text="¿Ya tienes una cuenta? Inicia sesión"
+            android:textColor="#387749"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Monitoreo inteligente IoT"
+            android:textColor="#657963"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</ScrollView>
